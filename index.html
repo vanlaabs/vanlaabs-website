@@ -265,7 +265,7 @@ footer .wrap { display: grid; gap: 28px; padding-block: 40px 48px; }
         <div class="text">
           <h2>Whimsy Woods<sup class="tm">™</sup></h2>
           <p class="prose" style="margin:0">Fly down an enchanted forest trail. Gather mushrooms to unlock new fairy styles and more.</p>
-          <div class="btn-row"><a class="btn btn-primary steam-link" target="_blank" rel="noopener" href="https://store.steampowered.com/app/5499100">Wishlist now on Steam</a><a class="btn btn-ghost" href="#whimsywoods">View game</a></div>
+          <div class="btn-row"><a class="btn btn-primary steam-link" target="_blank" rel="noopener" href="https://store.steampowered.com/app/5499100">Available now on Steam</a><a class="btn btn-ghost" href="#whimsywoods">View game</a></div>
         </div>
       </div>
     </div>
@@ -284,7 +284,7 @@ footer .wrap { display: grid; gap: 28px; padding-block: 40px 48px; }
     <div class="games-grid">
       <a class="game-card" href="#whimsywoods">
         <div class="art" data-img="images/whimsywoods_key_art" data-alt="Whimsy Woods"><span>Out Now!</span></div>
-        <div class="meta"><span class="badge"><span class="dot"></span>Coming December 22</span></div>
+        <div class="meta"><span class="badge"><span class="dot"></span>Available now on Steam</span></div>
         <h3>Whimsy Woods<sup class="tm">™</sup></h3>
         <p>Fly down an enchanted forest trail. Gather mushrooms to unlock new fairy styles and more.</p>
       </a>
@@ -459,9 +459,9 @@ SITE.socials.forEach(s => {
 
 const steam = document.getElementById("steam-slot");
 if (SITE.steamUrl) {
-  steam.innerHTML = `<a class="btn btn-primary" target="_blank" rel="noopener" href="${SITE.steamUrl}">Wishlist now on Steam</a>`;
+  steam.innerHTML = `<a class="btn btn-primary" target="_blank" rel="noopener" href="${SITE.steamUrl}">Available now on Steam</a>`;
 } else {
-  steam.innerHTML = `<span class="badge"><span class="dot"></span>Coming to Steam</span>`;
+  steam.innerHTML = `<span class="badge"><span class="dot"></span>Available now on Steam</span>`;
 }
 
 document.getElementById("year").textContent = new Date().getFullYear();

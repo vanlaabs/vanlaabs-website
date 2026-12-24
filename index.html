@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VanLaabs</title>
-<meta name="description" content="VanLaabs is an independent game studio. Home of Whimsy Woods.">
+<meta name="description" content="VanLaabs is an independent game studio. Whimsy Woods, our hand-drawn fairy racing game for 1–6 players, is available now on Steam.">
 <link rel="icon" type="image/png" sizes="16x16" href="images/logo_plain_16x16.png">
 <link rel="apple-touch-icon" href="images/logo_full_512x512.png">
 <style>
@@ -158,9 +158,13 @@ h2 .tm, h3 .tm { font-size: 0.45em; }
   background: var(--surface); box-shadow: inset 0 0 0 1px var(--line);
   transition: transform .2s ease, box-shadow .2s ease;
 }
-a.game-card:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 1px var(--muted); }
+.game-card:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 1px var(--muted); }
 .game-card .meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-inline: 6px; }
 .game-card h3 { font-size: var(--step-1); padding-inline: 6px; }
+.game-card .game-detail { text-decoration: none; color: inherit; }
+.game-card .game-detail:hover { text-decoration: underline; }
+.game-card .badge { text-decoration: none; }
+.game-card .badge:hover { color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
 .game-card p { margin: 0; padding-inline: 6px; color: var(--muted); }
 
 .feature { display: grid; grid-template-columns: 1.4fr 1fr; gap: 32px; align-items: center; }
@@ -186,8 +190,8 @@ a.game-card:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 1px var
 .facts dt { color: var(--muted); }
 .facts dd { margin: 0; text-align: right; font-weight: 500; }
 .features { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; color: var(--muted); }
-.features li { display: grid; grid-template-columns: 18px 1fr; gap: 10px; }
-.features li::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); margin-top: 0.6em; }
+.features li { display: grid; grid-template-columns: 16px 1fr; gap: 10px; }
+.features li::before { content: ""; width: 16px; height: 16px; background: url("images/whimsywoods-bullet.png") center / contain no-repeat; margin-top: 0.3em; }
 .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 @media (max-width: 760px) { .shots { grid-template-columns: 1fr; } }
 
@@ -264,8 +268,8 @@ footer .wrap { display: grid; gap: 28px; padding-block: 40px 48px; }
         </a>
         <div class="text">
           <h2>Whimsy Woods<sup class="tm">™</sup></h2>
-          <p class="prose" style="margin:0">Fly down an enchanted forest trail. Gather mushrooms to unlock new fairy styles and more.</p>
-          <div class="btn-row"><a class="btn btn-primary steam-link" target="_blank" rel="noopener" href="https://store.steampowered.com/app/5499100">Available now on Steam</a><a class="btn btn-ghost" href="#whimsywoods">View game</a></div>
+          <p class="prose" style="margin:0">Race down a winding woodland path in a hand-drawn fairy world. Travel solo or with up to six players to collect mushrooms and earn Fairy Dust as you dodge rocks, trees, and hopping frogs. Trade your spoils in the Mushroom Shop for items to use in your next run and glamours to customize your fairy.</p>
+          <div class="btn-row"><a class="btn btn-primary steam-link" target="_blank" rel="noopener" href="https://store.steampowered.com/app/5499100/?utm_source=vanlaabs&amp;utm_medium=website&amp;utm_campaign=general">Available now on Steam</a><a class="btn btn-ghost" href="#whimsywoods">View game</a></div>
         </div>
       </div>
     </div>
@@ -279,15 +283,17 @@ footer .wrap { display: grid; gap: 28px; padding-block: 40px 48px; }
   <section class="page" id="page-games" data-page="games" hidden>
     <div class="game-hero">
       <p class="eyebrow">Games</p>
-      <h1>What we're making</h1>
+      <h1>Our games</h1>
     </div>
     <div class="games-grid">
-      <a class="game-card" href="#whimsywoods">
+      <article class="game-card">
+        <a class="game-detail" href="#whimsywoods" aria-label="View Whimsy Woods">
         <div class="art" data-img="images/whimsywoods_key_art" data-alt="Whimsy Woods"><span>Out Now!</span></div>
-        <div class="meta"><span class="badge"><span class="dot"></span>Available now on Steam</span></div>
-        <h3>Whimsy Woods<sup class="tm">™</sup></h3>
-        <p>Fly down an enchanted forest trail. Gather mushrooms to unlock new fairy styles and more.</p>
-      </a>
+        </a>
+        <div class="meta"><a class="badge steam-link" href="https://store.steampowered.com/app/5499100/?utm_source=vanlaabs&amp;utm_medium=website&amp;utm_campaign=general" target="_blank" rel="noopener"><span class="dot"></span>Available now on Steam</a></div>
+        <h3><a class="game-detail" href="#whimsywoods">Whimsy Woods<sup class="tm">™</sup></a></h3>
+        <p>Race down a winding woodland path in a hand-drawn fairy world. Travel solo or with up to six players to collect mushrooms and earn Fairy Dust as you dodge rocks, trees, and hopping frogs. Trade your spoils in the Mushroom Shop for items to use in your next run and glamours to customize your fairy.</p>
+      </article>
     </div>
   </section>
 
@@ -306,24 +312,25 @@ footer .wrap { display: grid; gap: 28px; padding-block: 40px 48px; }
     <div class="two-col">
       <div class="prose" style="max-width:none">
         <h2 style="font-size:var(--step-2);color:var(--fg);margin-bottom:16px">About the game</h2>
-        <p>Fly down an enchanted forest trail. Gather mushrooms to unlock new fairy styles and more.</p>
-        <h3 style="font-size:var(--step-1);color:var(--fg);margin:28px 0 14px">Features</h3>
+        <p>Race down a winding woodland path in a hand-drawn fairy world. Travel solo or with up to six players to collect mushrooms and earn Fairy Dust as you dodge rocks, trees, and hopping frogs. Trade your spoils in the Mushroom Shop for items to use in your next run and glamours to customize your fairy.</p>
+        <h3 style="font-size:var(--step-1);color:var(--fg);margin:28px 0 14px">Enter the hand-drawn fantasy world of Whimsy Woods</h3>
         <ul class="features">
-          <li>Online multiplayer sessions with friends</li>
-          <li>A new trail every race, with forks and branching lanes</li>
-          <li>Purchase upgrades and items in the mushroom shop</li>
-          <li>Race the setting sun to gather as much as possible</li>
-          <li>Gather mushrooms to customize your character</li>
+          <li>Fly solo or with up to five friends. Pick mushrooms and avoid trees, rocks, and frogs while racing down the path</li>
+          <li>Experience Eclipse and Blood-Moon events that affect your Dust production rates</li>
+          <li>Customize your fairy with several glamours and auras from the Mushroom Shop</li>
+          <li>Trade your Dust for mushrooms to unlock more glamours, or spend it on items to use in the next run</li>
         </ul>
       </div>
       <aside>
         <dl class="facts">
-          <div><dt>Developer</dt><dd>VanLaabs LLC</dd></div>
+          <div><dt>Developer</dt><dd>VanLaabs</dd></div>
           <div><dt>Players</dt><dd>1–6</dd></div>
-          <div><dt>Platform</dt><dd>PC (Steam)</dd></div>
+          <div><dt>Publisher</dt><dd>VanLaabs</dd></div>
+          <div><dt>Platform</dt><dd>Windows PC (Steam)</dd></div>
           <div><dt>Status</dt><dd>Released on Steam</dd></div>
           <div><dt>Release</dt><dd>December 22, 2026</dd></div>
         </dl>
+        <div class="btn-row" style="margin-top:20px"><a class="btn btn-primary steam-link" href="https://store.steampowered.com/app/5499100/?utm_source=vanlaabs&amp;utm_medium=website&amp;utm_campaign=general" target="_blank" rel="noopener">Available now on Steam</a></div>
       </aside>
     </div>
 
@@ -413,16 +420,18 @@ footer .wrap { display: grid; gap: 28px; padding-block: 40px 48px; }
 
 <script>
 const SITE = {
-  steamUrl: "https://store.steampowered.com/app/5499100",
+  steamUrl: "https://store.steampowered.com/app/5499100/?utm_source=vanlaabs&utm_medium=website&utm_campaign=general",
   socials: [
     { name: "Discord",   url: "" },
     { name: "Instagram", url: "" },
     { name: "X",         url: "https://x.com/vanlaabs" },
     { name: "Bluesky",   url: "https://bsky.app/profile/vanlaabs.bsky.social" },
+    { name: "YouTube",   url: "https://www.youtube.com/@VanLaabs" },
+    { name: "Twitch",    url: "https://www.twitch.tv/directory/category/whimsy-woods" },
     { name: "Reddit",    url: "" },
     { name: "Facebook",  url: "" },
   ],
-  showEmptySocials: true,
+  showEmptySocials: false,
 };
 
 document.querySelectorAll("[data-img]").forEach(el => {
